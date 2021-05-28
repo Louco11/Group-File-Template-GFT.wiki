@@ -27,6 +27,14 @@ Inside it has a structure
 |param| Variables to insert into the template |
 |addFile| Files to create |
 
+addFile it has a structure
+|Key|Value|comment|
+|---|-----|-------|
+|name|Name when creating a file|You can use Param in the name|
+|path|Additional directories for saving| You can use Param in the name. Creates a catalog automatically if it does not exist|
+|fileTemplatePath|The name of the template from which the file is created|It must be specified with the extension .tm and you can specify the directory where this file is located|
+
+
 
 
 
