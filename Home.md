@@ -57,6 +57,21 @@ To create a file from a template, right-click on the gurney in which we want to 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Create%20File%20from%20Template.png)
 
 
+## Add File In Template
+To add a file to the template, right-click on it and select "Add file in template"
+The plugin will ask you to choose which template you want to add (if there are several of them) and will ask you to rename the file as it will be named in the template.
+
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile1.png)
+
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile2.png)
+
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile3.png)
+
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile4.png)
+
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile5.png)
+
+
 
 
 
