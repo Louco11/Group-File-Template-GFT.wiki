@@ -1,5 +1,7 @@
 ## This is a plugin for creating a group of files from templates.
 
+[Example](https://github.com/Louco11/ArchitecturalTemplates/tree/acc5faf8dcfa74999a64ca2b514ab643b2f50d57/templates)
+
 `IMPORTANT!!! If, when creating a "Template, Files" or adding a file to templates, there were no changes in the Project Catalog. Then remove the focus from the IDEA and return it back, THE PROBLEM IS UNDERSTANDING !!`
 
 To create an empty template, click on the "Tools" -> "Create New Template" menu item
