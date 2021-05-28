@@ -1,8 +1,14 @@
 ## This is a plugin for creating a group of files from templates.
 
-To create an empty template, click on the "Tools" -> "Create New Template" menu item and in the Dialog box enter the name of the template
+To create an empty template, click on the "Tools" -> "Create New Template" menu item
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Create%20New%20Empty%20Template.png)
+
+In the Dialog box enter the name of the template
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Dialog%20Create%20Empty%20Template.png)
 
 The plugin will create an empty template at the root of your project.
 
 All templates are stored in the folder "Your project name"/templates 
+![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Template%20In%20Tree%20Project.png)
+
 
