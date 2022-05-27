@@ -35,14 +35,14 @@ Inside it has a structure
 
 ## param
 The parameter is an array of strings. It can be in the File Structure in name and path. And also in the template itself.
-It is declared in brackets `{param}`
+It is declared in brackets `{param}`. If you want param in snake_case wrap it square brackets `[param]`
 Example
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/ParamExample.png)
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/ParamExample2.png)
 
-There is a default parameter for Java and Kotlin `{package}`
+There is a default parameter for Java and Kotlin `{package}` and `{pack}` for R.class example `import {pack}.R`
 
 When creating files from a template, the plugin will correct to fill in the parameter fields.
 
