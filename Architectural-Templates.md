@@ -1,6 +1,6 @@
 ## This is a plugin for creating a group of files from templates.
 
-[Example](https://github.com/Louco11/ArchitecturalTemplates/tree/acc5faf8dcfa74999a64ca2b514ab643b2f50d57/templates)
+[Example](https://github.com/Louco11/ArchitecturalTemplates/tree/master/templates/TestTemplate)
 
 [Plugin](https://plugins.jetbrains.com/plugin/16836-architectural-templates)
 
