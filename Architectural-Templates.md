@@ -31,11 +31,21 @@ Inside it has a structure
 |description| Description Template ||
 |path| Path to Template ||
 |param| Variables to insert into the template | list String|
+|selectParam| Variables to drop list with values into the template | list object SelectParam|
 |addFile| Files to create | list object File|
+
+structure SelectParam
+|Key|Value|comment|
+|---|-----|-------|
+|paramName| Variables to insert into the template||
+|paramValue| values | list String|
 
 ## param
 The parameter is an array of strings. It can be in the File Structure in name and path. And also in the template itself.
-It is declared in brackets `{param}`. If you want param in snake_case wrap it square brackets `[param]`
+It is declared in brackets `{param}`. 
+options after param [-s] - snake_case, [-C] - CamelCase [-c] -camelCase 
+example {"NewFeature"}[-s] equals new_feature
+
 Example
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/ParamExample.png)
