@@ -1,3 +1,7 @@
+`v3.6`
+- options after param [-s] - snake_case, [-C] - CamelCase [-c] -camelCase
+- new key in main.json:( selectParam {"paramName" : "name", "paramValue": ["val1","val2"]}) show drop list with values
+
 `v3.5`
 - new default tag {pack} - for R.class in import
 - param in snake_case if param in square brackets.
