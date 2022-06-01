@@ -6,7 +6,7 @@
 
 `IMPORTANT!!! If, when creating a "Template, Files" or adding a file to templates, there were no changes in the Project Catalog. Then remove the focus from the IDEA and return it back, THE PROBLEM IS UNDERSTANDING !!`
 
-To create an empty template, click on the "Tools" -> "Create New Template" menu item
+To create an empty template, click on the `"Tools"` -> `"Create New Template"` menu item
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Create%20New%20Empty%20Template.png)
 
@@ -16,7 +16,7 @@ In the Dialog box enter the name of the template
 
 The plugin will create an empty template at the root of your project.
 
-All templates are stored in the folder "Your project name"/templates 
+All templates are stored in the folder `"Your project name"/templates `
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Template%20In%20Tree%20Project.png)
 
@@ -43,8 +43,16 @@ structure SelectParam
 ## param
 The parameter is an array of strings. It can be in the File Structure in name and path. And also in the template itself.
 It is declared in brackets `{param}`. 
-options after param [-s] - snake_case, [-C] - CamelCase [-c] -camelCase 
-example {"NewFeature"}[-s] equals new_feature
+
+
+Options after param:
+* `[-s]` - snake_case
+* `[-C]` - CamelCase 
+* `[-c]` - camelCase 
+* `[-p]` - point.between.words
+
+
+example `{"NewFeature"}[-s]` equals `new_feature`
 
 Example
 
@@ -67,7 +75,9 @@ When creating files from a template, the plugin will correct to fill in the para
 |path|Additional directories for saving| You can use Param in the name. Creates a catalog automatically if it does not exist|
 |fileTemplatePath|The name of the template from which the file is created|It must be specified with the extension .tm and you can specify the directory where this file is located|
 
-To add resources to android, write the "res/" to the parameter "path" parameter
+To add resources to android, write the `"res/"` to the parameter `"path"` parameter
+
+To add test to android, write the `"test/"` to the parameter `"path"` parameter
 
 # Create Template
 To create a file from a template, right-click on the gurney in which we want to create and select the template we need from the list
@@ -76,7 +86,7 @@ To create a file from a template, right-click on the gurney in which we want to 
 
 
 ## Add File In Template
-To add a file to the template, right-click on it and select "Add file in template"
+To add a file to the template, right-click on it and select `"Add file in template"`
 The plugin will ask you to choose which template you want to add (if there are several of them) and will ask you to rename the file as it will be named in the template.
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/addFile1.png)
