@@ -1,3 +1,7 @@
+`v3.7`
+- new options after param [-p] point.between.words
+- create file with tests if path start "test"
+
 `v3.6`
 - options after param [-s] - snake_case, [-C] - CamelCase [-c] -camelCase
 - new key in main.json:( selectParam {"paramName" : "name", "paramValue": ["val1","val2"]}) show drop list with values
