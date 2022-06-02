@@ -1,5 +1,5 @@
 `v3.7`
-- new options after param [-p] point.between.words
+- new options after param [-p] point.between.words, [-sl] slash/between/word
 - create file with tests if path start "test"
 
 `v3.6`
