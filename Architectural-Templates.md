@@ -50,6 +50,7 @@ Options after param:
 * `[-C]` - CamelCase 
 * `[-c]` - camelCase 
 * `[-p]` - point.between.words
+* `[-sl]` - slash/between/word
 
 
 example `{"NewFeature"}[-s]` equals `new_feature`
