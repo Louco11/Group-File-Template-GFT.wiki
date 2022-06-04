@@ -61,7 +61,15 @@ Example
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/ParamExample2.png)
 
-There is a default parameter for Java and Kotlin `{package}` and `{pack}` for R.class example `import {pack}.R`
+Default parameter for Java and Kotlin `{package}` and `{pack}` for R.class example `import {pack}.R`
+
+`{time}` = 10:56
+
+`{day}` = 04
+
+`{month}` = 06
+
+`{year}` = 2022
 
 When creating files from a template, the plugin will correct to fill in the parameter fields.
 
