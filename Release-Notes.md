@@ -1,3 +1,8 @@
+`v3.8`
+- fix bug tag {pack}
+- new default tag {time} {day} {month} {year}
+- dialog not found file template
+
 `v3.7`
 - new options after param [-p] point.between.words, [-sl] slash/between/word
 - create file with tests if path start "test"
