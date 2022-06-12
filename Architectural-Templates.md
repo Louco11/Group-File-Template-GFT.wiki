@@ -89,7 +89,7 @@ To add resources to android, write the `"res/"` to the parameter `"path"` parame
 To add test to android, write the `"test/"` to the parameter `"path"` parameter
 
 # Create Template
-To create a file from a template, right-click on the gurney in which we want to create and select the template we need from the list
+To create a file from a template, right-click on the path in which we want to create and select the template we need from the list
 
 ![](https://github.com/Louco11/ArchitecturalTemplates/blob/master/screencut/Create%20File%20from%20Template.png)
 
