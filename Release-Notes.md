@@ -1,3 +1,7 @@
+`v3.9`
+- create file in path project if path start "~/" 
+- new options after param [-d] dash-between-words
+
 `v3.8`
 - fix bug tag {pack}
 - new default tag {time} {day} {month} {year}
