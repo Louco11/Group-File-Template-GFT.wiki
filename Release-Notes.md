@@ -1,3 +1,7 @@
+`v4.0`
+- bug fix
+- create empty directory without file
+
 `v3.9`
 - create file in path project if path start "~/" 
 - new options after param [-d] dash-between-words
