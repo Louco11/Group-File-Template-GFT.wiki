@@ -85,6 +85,8 @@ When creating files from a template, the plugin will correct to fill in the para
 |path|Additional directories for saving| You can use Param in the name. Creates a catalog automatically if it does not exist|
 |fileTemplatePath|The name of the template from which the file is created|It must be specified with the extension .tm and you can specify the directory where this file is located|
 
+if fime name empty else creat only directory 
+
 To add resources to android, write the `"res/"` to the parameter `"path"` parameter
 
 To add test to android, write the `"test/"` to the parameter `"path"` parameter
