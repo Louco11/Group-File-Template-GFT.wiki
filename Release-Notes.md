@@ -1,3 +1,6 @@
+`v4.2`
+- up version
+
 `v4.1`
 - bug fix
 
