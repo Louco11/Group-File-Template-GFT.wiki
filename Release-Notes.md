@@ -1,3 +1,6 @@
+`v4.6`
+- add short template
+
 `v4.5`
 - Migration on ui dsl 2
 
