@@ -1,6 +1,7 @@
 `v4.6`
 - add short template
 - bug fix
+- [-S] - SCREAMING_SNAKE_CASE
 
 `v4.5`
 - Migration on ui dsl 2
