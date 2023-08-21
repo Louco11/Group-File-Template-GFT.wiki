@@ -1,3 +1,6 @@
+`v4.7`
+- bug fix cursor
+
 `v4.6`
 - add short template
 - bug fix
