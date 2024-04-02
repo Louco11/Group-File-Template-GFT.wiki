@@ -1,3 +1,9 @@
+`v5.0`
+- fix show file on project tool
+
+`v4.9`
+- save template in ide
+
 `v4.8`
 - up version 
 
