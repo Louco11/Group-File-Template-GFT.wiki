@@ -1,3 +1,6 @@
+`v5.1`
+- Paste code into existing files
+
 `v5.0`
 - fix show file on project tool
 
