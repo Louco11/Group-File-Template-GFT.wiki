@@ -1,3 +1,6 @@
+`v5.2`
+- Show description in dialog create template
+
 `v5.1`
 - Paste code into existing files
 
