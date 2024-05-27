@@ -1,3 +1,6 @@
+`v5.3`
+- Add lowercase [-low]
+
 `v5.2`
 - Show description in dialog create template
 
